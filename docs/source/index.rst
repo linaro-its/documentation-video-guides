@@ -1,11 +1,14 @@
 Video Guides
 ############
 
+Linaro Automation Appliance
+---------------------------
+
 .. toctree::
    :maxdepth: 2
 
-   getting-started/index
-   adding-devices/index
-   testing/index
-   access/index
-   backends/index
+   laa/getting-started/index
+   laa/adding-devices/index
+   laa/testing/index
+   laa/access/index
+   laa/backends/index
