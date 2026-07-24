@@ -1,5 +1,5 @@
-Pull Labs
-=========
+KernelCI and PullLabs
+=====================
 
 .. raw:: html
 
