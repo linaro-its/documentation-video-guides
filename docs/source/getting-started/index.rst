@@ -6,5 +6,5 @@ Getting started with the Linaro Automation Appliance
 
    what-is-laa
    laa-onboarding
-   meet-mibs
+   meet-the-mibs
    network-setup
