@@ -1,5 +1,5 @@
-Onboarding a LAA
-================
+Onboarding a Linaro Automation Appliance (LAA)
+==============================================
 
 .. raw:: html
 

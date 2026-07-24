@@ -1,5 +1,5 @@
-What is the LAA?
-================
+What is the Linaro Automation Appliance (LAA)?
+==============================================
 
 .. raw:: html
 
