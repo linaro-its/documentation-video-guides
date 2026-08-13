@@ -4,6 +4,7 @@ Network Security
 .. raw:: html
 
    <video controls width="640"
+          poster="https://assets.linaro.com/videos/laa/it-security.jpg"
           src="https://assets.linaro.com/videos/laa/it-security.mp4">
      Your browser does not support the video tag.
    </video>
