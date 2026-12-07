@@ -5,3 +5,4 @@ Video Guides
    :maxdepth: 2
 
    laa/index
+   tuxsuite/index
